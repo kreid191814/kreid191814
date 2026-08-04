@@ -1,42 +1,76 @@
 ## ABOUT ME
-Hi there, I'm Kayla 👋🏿 👩🏿‍💻 ☁️ Cloud Engineer | Healthcare Technology | AI & Systems Modernization 
+Hi there, I'm Kayla 👋🏿 👩🏿‍💻 AI | Cloud | Product | Healthcare Technology | Data Analytics | Systems Modernization
 <p align="center">
   <img src="Shutterstock_2603055635-2.png" width="700" height="400"/>
 </p>
 
-Healthcare Technology Professional with 10+ years of experience supporting enterprise healthcare modernization, cloud technologies, data integration, and technical program delivery across federal healthcare programs.
-
-Recent hands-on experience includes designing and deploying AWS cloud infrastructure using custom Amazon VPC networking, EC2, Linux, Apache, and GitHub documentation.
+Technology professional with 10+ years of experience leading enterprise healthcare modernization, AI-enabled process improvement, cloud initiatives, data analytics, and digital transformation across federal healthcare programs.
+Experienced partnering with engineers, product managers, data analysts, business stakeholders, and executive leadership to deliver enterprise technology solutions that improve operational performance, data visibility, and customer outcomes.
+Currently expanding expertise in Generative AI, AWS Cloud, AI Product Management, and modern cloud architectures while building hands-on technical projects.x
 
 ## Featured Skills
-
-☁️ AWS Cloud Infrastructure
-
-🏥 Healthcare Modernization
-
-📊 Data Analytics
-
+☁️ AWS Cloud
 🤖 AI & Automation
-
+📊 Data Analytics & Visualization
+🏥 Healthcare Technology
 🔗 Systems Integration
-
-⚙️ Technical Program Delivery
+📈 Product & Program Management
+⚙️ Cloud Modernization
 
 My background includes:
-- Healthcare interoperability (FHIR, HL7, QRDA/XML)
-- SQL-based data validation and reporting
-- Power BI & Tableau analytics
-- Agile/SDLC environments
-- Federal healthcare modernization initiatives
-- Cloud and integration support within enterprise healthcare systems
 
-I'm passionate about the intersection of:
+AWS Cloud Infrastructure
+Oracle Health
+AI Workflow Automation
+Microsoft Copilot
+ChatGPT
+Power Automate
+SQL
+Power BI
+Tableau
+REST APIs
+HL7
+FHIR
+QRDA
+XML
+JSON
+GitHub
+Jira
+Confluence
+Agile
+SDLC
+Executive Dashboards
+Product Delivery
+Systems Integration
 
-☁️ Cloud Modernization  
-🤖 AI Workflow Automation  
-🏥 Healthcare Technology  
-📊 Operational Analytics  
-🔗 Systems Integration  
+PASSIONATE ABOUT
+☁️ Cloud Modernization
+🤖 Artificial Intelligence
+📊 Data Products & Visualization
+🏥 Healthcare Technology
+🚀 Product Innovation
+🔗 Enterprise Systems Integration
+
+TECHNOLOGIES & TOOLS
+Cloud
+AWS • EC2 • IAM • S3 • VPC • CloudWatch • Linux
+Analytics
+Power BI • Tableau • SQL Server • Excel • Data Visualization
+AI & Automation
+ChatGPT • Microsoft Copilot • Power Automate • AWS AI
+Development
+GitHub • REST APIs • JSON • XML • Jira • Confluence
+Healthcare
+Oracle Health • HL7 • FHIR • QRDA • Healthcare Interoperability
+
+CURRENTLY BUILDING
+AI Product Portfolio
+AWS AI Projects
+Cloud Infrastructure Labs
+SQL Portfolio
+Power BI Dashboards
+AI Workflow Automation
+Healthcare Analytics Solutions
   
 ## FEATURED PROJECTS
 These projects demonstrate hands-on experience across AWS cloud infrastructure, healthcare modernization, systems integration, automation, and data analytics.
