@@ -8,7 +8,7 @@ Technology professional with 10+ years of experience leading enterprise healthca
 Experienced partnering with engineers, product managers, data analysts, business stakeholders, and executive leadership to deliver enterprise technology solutions that improve operational performance, data visibility, and customer outcomes.
 Currently expanding expertise in Generative AI, AWS Cloud, AI Product Management, and modern cloud architectures while building hands-on technical projects.x
 
-## Featured Skills
+## FEATURED SKILLS
 ☁️ AWS Cloud
 🤖 AI & Automation
 📊 Data Analytics & Visualization
@@ -17,7 +17,7 @@ Currently expanding expertise in Generative AI, AWS Cloud, AI Product Management
 📈 Product & Program Management
 ⚙️ Cloud Modernization
 
-My background includes:
+MY BACKGROUND INCLUDES:
 
 AWS Cloud Infrastructure
 Oracle Health
