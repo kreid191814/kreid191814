@@ -76,7 +76,7 @@ Healthcare Analytics Solutions
 These projects demonstrate hands-on experience across AWS cloud infrastructure, healthcare modernization, systems integration, automation, and data analytics.
 
 ### [Cloud Production Tracker](https://github.com/kreid191814/cloud-production-tracker)
-**AWS | Amazon VPC | EC2 | Linux | Apache | GitHub**
+**AWS | Amazon VPC | EC2 | Linux | Apache | GitHub | Identity & Access Management**
 
 Designed and deployed a custom AWS cloud infrastructure using a custom Amazon VPC, public and private subnets,EC2, Security Groups,Apache, and GitHub documentation.
 
@@ -91,7 +91,7 @@ Healthcare modernization project focused on Oracle Health EHR workflows, interop
 Healthcare quality improvement and reporting project supporting federal program initiatives.
 
 ### [Qualified Health Plan Enrollment Experience Survey](https://github.com/kreid191814/cms-qhp-survey-project)
-**AWS | AMAZON VPC | EC2 | JIRA | CONFLUENCE**
+**AWS | AMAZON VPC | EC2 | JIRA | CONFLUENCE | Identity & Access Management**
 
 CMS healthcare analytics project supporting survey reporting and enrollment experience analysis.
 
