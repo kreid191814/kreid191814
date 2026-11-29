@@ -1,5 +1,6 @@
 ## ABOUT ME
-Hi there, I'm Kayla 👋🏿 👩🏿‍💻 Identity & Access Management | Cloud | Healthcare Technology | Cybersecurity | Data Analytics | Systems Modernization
+Hi there, I'm Kayla 👋🏿 👩🏿‍💻 
+Identity & Access Management | Cloud | Healthcare Technology | Cybersecurity | Data Analytics | Systems Modernization
 <p align="center">
   <img src="Shutterstock_2603055635-2.png" width="700" height="400"/>
 </p>
@@ -34,7 +35,7 @@ Multi-Factor Authentication (MFA)
 SharePoint Access Administration
 AWS IAM
 
-Cloud & Infrastructure
+##Cloud & Infrastructure
 Amazon Web Services (AWS)
 Amazon EC2
 Amazon VPC
@@ -43,7 +44,7 @@ AWS Security Groups
 Amazon CloudWatch
 Apache HTTP Server
 
-Operating Systems & Virtualization
+##Operating Systems & Virtualization
 Windows
 Windows Server
 Linux
@@ -52,20 +53,20 @@ Group Policy
 Oracle VirtualBox
 VMware
 
-Data Analytics
+##Data Analytics
 Microsoft Power BI
 Tableau
 SQL Server
 Microsoft Excel
 Data Visualization & Reporting
 
-AI & Automation
+##AI & Automation
 Microsoft Power Automate
 Microsoft Power Apps
 Microsoft Copilot
 ChatGPT
 
-Systems Integration & Project Delivery
+##Systems Integration & Project Delivery
 REST APIs
 JSON & XML
 GitHub
@@ -73,7 +74,7 @@ Jira
 Confluence
 Agile & SDLC
 
-Healthcare Technology
+##Healthcare Technology
 Oracle Health (Cerner)
 Epic
 HL7
@@ -88,7 +89,9 @@ Master of Science in Information Technology
 Bachelor's Degree in Health Information
 
 📚 Currently Learning
+
 I am continuing to develop my hands-on technical skills in the following areas:
+
 IAM Engineering & Identity Governance
 Cybersecurity & Cloud Security
 Linux Command-Line Fundamentals
@@ -108,25 +111,25 @@ Personal cloud infrastructure project inspired by a production tracking workflow
 
 💼 Featured Professional Projects
 
-PATH EHR
+##PATH EHR
 
 Oracle Health | Microsoft Entra ID | IAM | SharePoint | Healthcare Interoperability
 
 Supporting a federal healthcare modernization initiative through enterprise implementation, access administration, external user onboarding, systems integration, and project coordination.
 
-Qualified Health Plan Enrollment Experience Survey
+##Qualified Health Plan Enrollment Experience Survey
 
 IAM | MFA | SSO | Jira | Confluence | CMS
 
 Supported a federal healthcare survey program through technical project management, application access initiatives, authentication requirements, and Agile delivery.
 
-Practice Improvement and Measures Management Support (PIMMS)
+##Practice Improvement and Measures Management Support (PIMMS)
 
 Microsoft Excel | Power BI | Healthcare Analytics
 
 Supported federal healthcare quality improvement initiatives through data analysis, reporting, and performance measurement.
 
-Vaccine or Test
+##Vaccine or Test
 
 Public Health | Data Analytics | Project Management
 
